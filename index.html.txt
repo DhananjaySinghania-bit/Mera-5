@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhananjay - Personal Website</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Roboto', sans-serif; margin: 0; padding: 0; background: #f4f4f4; color: #333; }
+        header { background: #1e90ff; color: white; padding: 40px 20px; text-align: center; }
+        header h1 { margin: 0; font-size: 2.5em; }
+        header p { margin: 10px 0 0 0; font-size: 1.2em; }
+
+        section { padding: 40px 20px; text-align: center; }
+        section h2 { margin-bottom: 15px; font-size: 1.8em; color: #1e90ff; }
+
+        img { border-radius: 50%; width: 160px; height: 160px; object-fit: cover; margin-bottom: 20px; transition: transform 0.3s; }
+        img:hover { transform: scale(1.05); }
+
+        .card { background: white; padding: 20px; margin: 10px; border-radius: 10px; box-shadow: 0 3px 6px rgba(0,0,0,0.1); display: inline-block; max-width: 250px; vertical-align: top; }
+
+        .message { background: #e0f7fa; color: #00796b; padding: 30px 20px; border-radius: 10px; margin: 20px auto; max-width: 800px; line-height: 1.6; text-align: left; white-space: pre-line; font-size: 1em; }
+
+        .buttons a { display: inline-block; margin: 10px; color: white; background: #1e90ff; padding: 10px 20px; border-radius: 5px; text-decoration: none; font-weight: bold; transition: background 0.3s; }
+        .buttons a:hover { background: #0d6efd; }
+
+        footer { text-align: center; padding: 20px; background: #1e90ff; color: white; }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>Dhananjay</h1>
+        <p>Empowering Change through Knowledge and Action</p>
+    </header>
+
+    <!-- About Me Section -->
+    <section id="about">
+        <img src="https://i.ibb.co/bjVXzDYm/IMG-17585350943633751.jpg" alt="Dhananjay">
+        <h2>About Me</h2>
+        <p>Hi! I'm Dhananjay, passionate about technology, education, and social reform. I strive to create impactful solutions that bridge gaps and foster inclusive growth.</p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="card">Graphics Designing</div>
+        <div class="card">HTML & CSS</div>
+        <div class="card">AI Based Work</div>
+        <div class="card">Architecting</div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="card">App building Ongoing ⏸️</div>
+        <div class="card">Website ✅</div>
+        <div class="card">Business card & logo ✅</div>
+        <div class="card">More…</div>
+    </section>
+
+    <!-- Note Section -->
+    <section id="note">
+        <h2>Note</h2>
+        <div class="message">
+&gt; Hello!  
+If you truly want to become successful, you must apply the (wwwH)-rule in your life. Without it, success will remain out of reach. People may misunderstand you, no matter which field you are in—whether it’s academics, your career, or any other area.
+
+Remember, success isn’t measured by how much money you have. True success comes when your actions inspire others or improve lives because of you.
+
+This (wwwH)-rule is unique and cannot be found on the internet or anywhere else—it has been created by me personally to help people.
+
+To understand what the (wwwH)-rule is and how to apply it in your daily life, contact us.👇🏼
+        </div>
+    </section>
+
+    <!-- Buttons Section -->
+    <section class="buttons">
+        <a href="mailto:iimmenseaiexperts@gmail.com">Email</a>
+        <a href="tel:+919219671761">Phone</a>
+        <a href="https://www.instagram.com/cosmos_reformist" target="_blank">Instagram</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2025 Dhananjay. All rights reserved.
+    </footer>
+</body>
+</html>
